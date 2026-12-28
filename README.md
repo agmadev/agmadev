@@ -8,7 +8,7 @@ I co-founded a travel platform that isn't released yet, and I designed its whole
 
 - Backend: Java, Spring Boot, PostgreSQL, Redis, Kafka
 - AI: Python, Claude Code
-- Servers: Linux, Docker, GitHub Actions
+- Servers: Linux, Docker, Kubernetes, GitHub Actions
 
 **Have a look at**
 
