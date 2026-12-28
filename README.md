@@ -14,6 +14,6 @@ I co-founded a travel platform that isn't released yet, and I designed its whole
 
 - [ai-workflows](https://github.com/agmadev/ai-workflows): a research tool for Claude Code that shows its sources and leaves the decision to you
 
-Most of my other work is private.
+All my other work is private.
 
 Open to remote work, as an employee or contractor: contact@agma.dev
