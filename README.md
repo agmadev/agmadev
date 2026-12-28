@@ -19,9 +19,7 @@ I work in both Java and Python, often side by side in the same system.
 
 ## Projects
 
-- **Travel platform** (pre-launch): I've designed two separate AI systems, now going into development:
-  - **AI chatbot**: works out what travellers want from the conversation
-  - **AI content writer**: drafts the platform's travel guides
+- **Travel platform** (pre-launch): an AI chatbot and a separate AI content writer, both designed and going into development.
 - **[ai-workflows](https://github.com/agmadev/ai-workflows)**: a research tool for Claude Code that shows its sources and leaves the decision to you. I keep developing and optimising my AI workflows.
 - **Trading system** (personal project): trades crypto live with my own money, with stock strategies in research.
 
