@@ -4,6 +4,8 @@
 
 Co-founder and sole backend architect of a travel platform, now in pre-launch: nine Java and Spring Boot microservices behind one API gateway. I also designed and built the AI system our whole company runs on, from strategy and finance to product and code.
 
+I work in both Java and Python, often side by side in the same system.
+
 ## Stack
 
 | Area | Technologies |
@@ -19,7 +21,9 @@ Co-founder and sole backend architect of a travel platform, now in pre-launch: n
 
 **[ai-workflows](https://github.com/agmadev/ai-workflows)**: a research tool for Claude Code that shows its sources and leaves the decision to you.
 
-All my other work is private.
+**Trading system** (private): trades crypto live with my own money, with stock strategies in research.
+
+The rest of my work is private too.
 
 ## Contact
 
