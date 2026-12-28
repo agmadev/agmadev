@@ -23,4 +23,8 @@ All my other work is private.
 
 ## Contact
 
-Open to remote work, as an employee or contractor. If you're interested in AI workflows, feel free to get in touch too: [contact@agma.dev](mailto:contact@agma.dev)
+Open to remote work, as an employee or contractor.
+
+Interested in AI workflows? I'm happy to talk about those too.
+
+**Email:** [contact@agma.dev](mailto:contact@agma.dev)
