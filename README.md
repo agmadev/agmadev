@@ -1,4 +1,4 @@
-# Hi, I'm Joakim 👋
+# agmadev
 
 Backend developer, living in Bangkok and working remotely.
 
