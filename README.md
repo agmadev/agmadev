@@ -1,19 +1,26 @@
 # agmadev
 
-Backend developer, living in Bangkok and working remotely.
+**Java Backend Engineer**, based in Bangkok and working remotely.
 
-I co-founded a travel platform that isn't released yet, and I designed its whole backend: nine Java and Spring Boot services. I also built the AI setup our company runs on, where plans and code are reviewed before they're accepted.
+Co-founder and sole backend architect of a travel platform, now in pre-launch: nine Java and Spring Boot microservices behind one API gateway. I also built the AI development system our company runs on, where plans and code are reviewed before they're accepted.
 
-**What I work with**
+## Stack
 
-- Backend: Java, Spring Boot, PostgreSQL, Redis, Kafka
-- AI: Python, Claude Code
-- Servers: Linux, Docker, Kubernetes, GitHub Actions
+| Area | Technologies |
+| :--- | :--- |
+| **Languages & frameworks** | Java 17–21, Spring Boot 3, Spring WebFlux, Java EE, Python |
+| **Data & messaging** | PostgreSQL, Redis, MongoDB, JPA/Hibernate, Flyway, Kafka, RabbitMQ |
+| **Architecture & security** | Microservices, REST APIs, Spring Cloud Gateway, Spring Security, OAuth2, JWT |
+| **Testing & build** | JUnit 5, Mockito, Testcontainers, Maven |
+| **Infrastructure** | Docker, Kubernetes, CI/CD (GitHub Actions), AWS, Azure, Cloudflare R2, Linux VPS |
+| **AI engineering** | Claude Code, agentic workflows, context engineering, LLM evaluation, token optimisation |
 
-**Have a look at**
+## Projects
 
-- [ai-workflows](https://github.com/agmadev/ai-workflows): a research tool for Claude Code that shows its sources and leaves the decision to you
+**[ai-workflows](https://github.com/agmadev/ai-workflows)**: a research tool for Claude Code that shows its sources and leaves the decision to you.
 
 All my other work is private.
 
-Open to remote work, as an employee or contractor: contact@agma.dev
+## Contact
+
+Open to remote work, as an employee or contractor: [contact@agma.dev](mailto:contact@agma.dev)
