@@ -2,7 +2,7 @@
 
 **Java Backend Engineer**, based in Bangkok and working remotely.
 
-Co-founder and sole backend architect of a travel platform, now in pre-launch: nine Java and Spring Boot microservices behind one API gateway. I also built the AI development system our company runs on, where plans and code are reviewed before they're accepted.
+Co-founder and sole backend architect of a travel platform, now in pre-launch: nine Java and Spring Boot microservices behind one API gateway. I also designed and built the AI system our whole company runs on, from strategy and finance to product and code.
 
 ## Stack
 
